@@ -1,0 +1,22 @@
+{
+	"key.category.amici.principale": "Amici",
+	"key.amici.apri": "Apri schermata Amici",
+	"key.amici.accetta": "Accetta invito",
+	"key.amici.rifiuta": "Rifiuta invito",
+	"screen.amici.titolo": "Amici",
+	"screen.amici.invita": "Invita",
+	"screen.amici.rimuovi": "Rimuovi",
+	"screen.amici.nome": "Nome",
+	"screen.amici.codice": "Codice amico",
+	"screen.amici.aggiungi": "Aggiungi",
+	"screen.amici.test": "Simula invito (test)",
+	"screen.amici.fine": "Fine",
+	"screen.amici.vuoto": "Nessun amico. Aggiungine uno qui sotto.",
+	"screen.amici.compila": "Inserisci nome e codice amico.",
+	"screen.amici.rete": "L'invio vero arriva nella fase 2.",
+	"invito.da": "Invito da %s",
+	"invito.accetta": "Accetta",
+	"invito.rifiuta": "Rifiuta",
+	"toast.amici.titolo": "Amici",
+	"toast.amici.accettato": "Invito accettato (la connessione arriva nella fase 2)."
+}

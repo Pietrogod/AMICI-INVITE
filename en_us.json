@@ -1,0 +1,22 @@
+{
+	"key.category.amici.principale": "Friends",
+	"key.amici.apri": "Open Friends screen",
+	"key.amici.accetta": "Accept invite",
+	"key.amici.rifiuta": "Decline invite",
+	"screen.amici.titolo": "Friends",
+	"screen.amici.invita": "Invite",
+	"screen.amici.rimuovi": "Remove",
+	"screen.amici.nome": "Name",
+	"screen.amici.codice": "Friend code",
+	"screen.amici.aggiungi": "Add",
+	"screen.amici.test": "Simulate invite (test)",
+	"screen.amici.fine": "Done",
+	"screen.amici.vuoto": "No friends yet. Add one below.",
+	"screen.amici.compila": "Enter a name and a friend code.",
+	"screen.amici.rete": "Real invites arrive in phase 2.",
+	"invito.da": "Invite from %s",
+	"invito.accetta": "Accept",
+	"invito.rifiuta": "Decline",
+	"toast.amici.titolo": "Friends",
+	"toast.amici.accettato": "Invite accepted (connecting arrives in phase 2)."
+}

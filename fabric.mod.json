@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "amici",
+	"version": "${version}",
+	"name": "Amici",
+	"description": "Lista amici e inviti semplici per i mondi singleplayer, in stile Minecraft.",
+	"authors": [
+		"Amici"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/amici/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.amici.AmiciMod"
+		],
+		"client": [
+			"com.amici.client.AmiciClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
